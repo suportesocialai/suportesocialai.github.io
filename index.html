@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade e Termos de Uso — Social AI</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+      background-color: #f8fafc;
+    }
+    .header-banner {
+      background-color: #0f172a;
+      color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 12px 12px 0 0;
+      border-bottom: 4px solid #1d4ed8;
+    }
+    .header-banner h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.65rem;
+      color: #ffffff;
+    }
+    .header-banner .subtitle {
+      margin: 0 0 14px 0;
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+    .header-banner .meta {
+      margin: 0;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+    .content-wrapper {
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    h2.part-title {
+      color: #1d4ed8;
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 8px;
+      margin-top: 32px;
+      margin-bottom: 20px;
+    }
+    h2.part-title:first-child {
+      margin-top: 0;
+    }
+    h3 {
+      color: #0f172a;
+      font-size: 1.1rem;
+      margin-top: 24px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      color: #334155;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .summary-box {
+      background-color: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+    .summary-box h4 {
+      margin: 0 0 10px 0;
+      color: #1e40af;
+      font-size: 1.02rem;
+    }
+    .summary-box ul {
+      margin: 0;
+    }
+    .warning-box {
+      background-color: #f1f5f9;
+      border-left: 4px solid #334155;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header-banner">
+    <h1>Política de Privacidade e Termos de Uso</h1>
+    <p class="subtitle">Aplicativo Social AI — Assistente Inteligente de Respostas e Comentários</p>
+    <p class="meta">Última atualização: <strong>Dezembro de 2026</strong> &nbsp;|&nbsp; Conformidade: <strong>LGPD (Lei nº 13.709/2018) e Políticas Google Play</strong></p>
+  </div>
+
+  <div class="content-wrapper">
+
+    <h2 class="part-title">PARTE I — POLÍTICA DE PRIVACIDADE</h2>
+
+    <div class="summary-box">
+      <h4>Resumo Rápido (Privacidade em Primeiro Lugar)</h4>
+      <ul>
+        <li><strong>Zero coleta em servidores próprios:</strong> O Social AI não possui servidores externos para armazenar suas conversas, imagens, áudios ou textos.</li>
+        <li><strong>Processamento efêmero (cache local privado):</strong> As capturas ocorrem apenas quando você aciona o botão, nunca são salvas na Galeria e são apagadas automaticamente após o uso.</li>
+        <li><strong>Sua própria chave de API:</strong> A comunicação é feita diretamente do seu dispositivo para a API do Google Gemini usando a chave cadastrada por você.</li>
+      </ul>
+    </div>
+
+    <h3>1. Introdução e Compromisso com a Privacidade</h3>
+    <p>Esta Política de Privacidade descreve como o aplicativo <strong>Social AI</strong>, desenvolvido e mantido por <strong>[Seu Nome Completo]</strong> ("Desenvolvedor"), trata as informações durante o uso do aplicativo, em total conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e as diretrizes da Google Play. Para dúvidas ou solicitações relacionadas à privacidade, o contato oficial é <strong>suporte.socialai@gmail.com</strong>.</p>
+
+    <h3>2. Dados Tratados e Funcionamento Técnico</h3>
+    <p>O Social AI foi projetado sob o princípio da minimização de dados (<em>Privacy by Design</em>). O aplicativo não exige criação de conta, não solicita nome, telefone ou endereço, e não mantém banco de dados centralizado.</p>
+    <ul>
+      <li><strong>Chave de API do Google Gemini (BYOK):</strong> Para funcionar, o usuário insere sua própria chave de API gerada no Google AI Studio. Essa chave fica armazenada exclusivamente na memória local segura criptografada do dispositivo do usuário e nunca é enviada ao Desenvolvedor.</li>
+      <li><strong>Capturas de Tela e Áudio Interno:</strong> Quando o usuário aciona manualmente a barra flutuante ("INICIAR" e "PARAR"), o aplicativo captura temporariamente o conteúdo da tela e o áudio interno reproduzido pelo aparelho exclusivamente no cache interno privado do dispositivo (<code>cacheDir</code>), nunca salvando arquivos na Galeria ou pastas públicas.</li>
+      <li><strong>Envio Direto para Inteligência Artificial:</strong> Os dados capturados são transmitidos diretamente do dispositivo do usuário, via conexão criptografada (HTTPS), para os servidores da API do Google Gemini com a única finalidade de gerar as sugestões de resposta solicitadas.</li>
+      <li><strong>Exclusão Automática:</strong> Imediatamente após a geração das respostas, cancelamento ou encerramento da sessão, os arquivos temporários são removidos automaticamente do cache local do aparelho.</li>
+    </ul>
+
+    <h3>3. Permissões Sensíveis do Sistema (Android)</h3>
+    <p>Para entregar sua funcionalidade principal, o Social AI solicita permissões específicas do Android mediante consentimento explícito e prévio do usuário:</p>
+    <ul>
+      <li><strong>Sobreposição de Tela (Exibir sobre outros apps):</strong> Necessária exclusivamente para exibir a barra flutuante de controle discreta enquanto o usuário navega em outros aplicativos.</li>
+      <li><strong>Captura de Tela e Áudio Interno (MediaProjection / AudioPlaybackCapture):</strong> Ativadas somente sob demanda manual do usuário para ler o contexto visual e o áudio reproduzido na tela. O aplicativo <strong>não solicita permissão de microfone</strong> e <strong>nunca</strong> realiza gravações ocultas, em segundo plano ou da voz do usuário.</li>
+    </ul>
+
+    <h3>4. Compartilhamento de Dados com Terceiros</h3>
+    <p>O Desenvolvedor não vende, aluga ou compartilha dados dos usuários com corretores de dados ou redes de anúncios comportamentais. O único terceiro envolvido na operação técnica é:</p>
+    <ul>
+      <li><strong>Google LLC (API Google Gemini):</strong> Recebe o conteúdo capturado diretamente do dispositivo do usuário para processamento de linguagem natural, sujeito aos Termos de Serviço e Política de Privacidade do Google AI / Google Cloud.</li>
+    </ul>
+
+    <h3>5. Direitos do Usuário e Contato</h3>
+    <p>Como todos os dados e configurações residem exclusivamente no aparelho do usuário, você tem controle total sobre eles, podendo limpar os dados do aplicativo ou desinstalá-lo a qualquer momento para apagar definitivamente qualquer registro local. Para dúvidas sobre esta política, entre em contato pelo e-mail: <strong>suporte.socialai@gmail.com</strong>.</p>
+
+    <h2 class="part-title">PARTE II — TERMOS DE USO</h2>
+
+    <h3>1. Aceitação dos Termos</h3>
+    <p>Ao baixar, instalar ou utilizar o aplicativo <strong>Social AI</strong>, você concorda integralmente com estes Termos de Uso. Caso não concorde com qualquer disposição aqui prevista, você não deverá utilizar o aplicativo.</p>
+
+    <h3>2. Natureza da Ferramenta e Isenção sobre Conteúdo Gerado por IA</h3>
+    <p>O Social AI é uma ferramenta independente de produtividade e assistência de escrita. O aplicativo apenas fornece a interface técnica para conectar o dispositivo do usuário ao modelo de inteligência artificial Google Gemini, sem realizar cliques, envios ou postagens automatizadas.</p>
+
+    <div class="warning-box">
+      <strong>Aviso Importante:</strong> As respostas, comentários e textos sugeridos são gerados automaticamente por inteligência artificial. O usuário deve revisar cuidadosamente qualquer sugestão antes de copiar, enviar ou publicar. <strong>Você é o único e exclusivo responsável pelo conteúdo que decide publicar ou enviar a terceiros.</strong>
+    </div>
+
+    <p>O Desenvolvedor não garante que as respostas geradas pela inteligência artificial sejam precisas, adequadas a todos os contextos sociais ou livres de interpretações ambíguas, isentando-se de responsabilidade por eventuais conflitos, bloqueios em plataformas terceiras ou danos decorrentes do uso das sugestões.</p>
+
+    <h3>3. Uso Responsável e Condutas Proibidas</h3>
+    <p>Ao utilizar o recurso de captura de tela e áudio interno, o usuário compromete-se a respeitar a legislação vigente e a privacidade de terceiros, sendo expressamente proibido utilizar o Social AI para:</p>
+    <ul>
+      <li>Praticar calúnia, injúria, difamação, assédio, discurso de ódio, ameaças ou qualquer ato ilícito;</li>
+      <li>Capturar ou divulgar informações confidenciais, senhas, dados bancários ou conversas privadas de terceiros sem consentimento ou em violação à lei;</li>
+      <li>Violar termos de uso de plataformas de terceiros ou direitos de propriedade intelectual;</li>
+      <li>Realizar engenharia reversa, descompilar ou tentar explorar falhas no código do aplicativo.</li>
+    </ul>
+
+    <h3>4. Uso da Chave de API Própria (BYOK) e Custos</h3>
+    <p>O funcionamento do aplicativo depende da inserção de uma chave de API válida obtida pelo próprio usuário junto ao Google AI Studio. O Desenvolvedor não possui controle sobre limites de cota gratuita, bloqueios, alterações de políticas ou eventuais cobranças geradas diretamente pelo Google caso o usuário ative faturamento em sua conta Google Cloud.</p>
+
