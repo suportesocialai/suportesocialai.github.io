@@ -101,9 +101,18 @@
       padding-top: 18px;
       border-top: 1px solid #e2e8f0;
     }
-  </style>
+    .lang-switcher { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 14px; }
+    .lang-btn { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 6px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    .lang-btn.active { background: #2563eb; border-color: #3b82f6; }
+    .hidden { display: none; }
+  </style>  
 </head>
 <body>
+  <div id="lang-pt">
+    <div class="lang-switcher" style="background:#0f172a; padding:12px 20px 0; border-radius:12px 12px 0 0; margin-bottom:0;">
+      <button class="lang-btn active" onclick="setLang('pt')">Português</button>
+      <button class="lang-btn" onclick="setLang('en')">English</button>
+    </div>
 
   <div class="header-banner">
     <h1>Política de Privacidade e Termos de Uso</h1>
@@ -194,6 +203,90 @@
   <footer>
     &copy; 2026 Social AI &mdash; Todos os direitos reservados. Contato: suporte.socialai@gmail.com
   </footer>
+</div>
+    <div id="lang-en" class="hidden">
+    <div class="header-banner">
+      <div class="lang-switcher">
+        <button class="lang-btn" onclick="setLang('pt')">Português</button>
+        <button class="lang-btn active" onclick="setLang('en')">English</button>
+      </div>
+      <h1>Privacy Policy and Terms of Use</h1>
+      <p class="subtitle">Social AI App — Smart Reply and Comment Assistant</p>
+      <p class="meta">Last updated: <strong>December 2026</strong> &nbsp;|&nbsp; Compliance: <strong>LGPD (Law No. 13.709/2018) & Google Play Policies</strong></p>
+    </div>
 
+    <div class="content-wrapper">
+      <h2 class="part-title">PART I — PRIVACY POLICY</h2>
+      <div class="summary-box">
+        <h4>Quick Summary (Privacy First)</h4>
+        <ul>
+          <li><strong>Zero collection on proprietary servers:</strong> Social AI does not operate external servers to store your chats, images, audio, or text.</li>
+          <li><strong>Ephemeral processing (private local cache):</strong> Captures occur only when you tap the button, are never saved to your Gallery, and are automatically deleted after use.</li>
+          <li><strong>Your own API key:</strong> Communication goes directly from your device to the Google Gemini API using the key you provide.</li>
+        </ul>
+      </div>
+
+      <h3>1. Introduction and Commitment to Privacy</h3>
+      <p>This Privacy Policy describes how the <strong>Social AI</strong> application, developed and maintained by <strong>Social AI Assistant Studio</strong> ("Developer"), handles information during use of the app, in full compliance with Brazil's General Data Protection Law (LGPD — Law No. 13.709/2018) and Google Play policies. For privacy-related questions or requests, contact <strong>suporte.socialai@gmail.com</strong>.</p>
+
+      <h3>2. Data Processed and Technical Operation</h3>
+      <p>Social AI was built on the principle of data minimization (<em>Privacy by Design</em>). The app does not require account creation, does not ask for your name, phone number, or address, and maintains no centralized database.</p>
+      <ul>
+        <li><strong>Google Gemini API Key (BYOK):</strong> The user enters their own API key generated in Google AI Studio. This key is stored exclusively in the encrypted local storage of the user's device and is never transmitted to the Developer.</li>
+        <li><strong>Screen Capture and Internal Audio:</strong> When the user manually triggers the floating bar ("START" and "STOP"), the app temporarily captures screen content and internal device playback audio exclusively inside the app's private local cache (<code>cacheDir</code>), never saving files to the Gallery or public folders.</li>
+        <li><strong>Direct Transmission to AI:</strong> Captured data is sent directly from the user's device over an encrypted connection (HTTPS) to Google Gemini API servers solely for generating the requested reply suggestions.</li>
+        <li><strong>Automatic Deletion:</strong> Immediately after generating replies, canceling, or ending the session, temporary files are automatically wiped from the device's local cache.</li>
+        <li><strong>Optional Local PIN Lock (6 digits):</strong> If enabled in settings, the 6-digit numeric PIN is stored strictly on the local device, with no remote recovery by the Developer if forgotten.</li>
+      </ul>
+
+      <h3>3. Sensitive System Permissions (Android)</h3>
+      <ul>
+        <li><strong>Display Over Other Apps (System Overlay):</strong> Required exclusively to show the discrete floating control bar while navigating other apps.</li>
+        <li><strong>Screen Capture and Internal Audio (MediaProjection / AudioPlaybackCapture / RECORD_AUDIO):</strong> Activated solely on manual user demand to read on-screen visual context and internal device playback audio. Although Android displays its standard audio permission dialog, the app <strong>does not record ambient voice via the external microphone</strong> and <strong>never</strong> performs hidden, background, or user voice recordings.</li>
+      </ul>
+
+      <h3>4. Data Sharing with Third Parties</h3>
+      <ul>
+        <li><strong>Google LLC (Google Gemini API):</strong> The only third party involved; receives captured content directly from the user's device for natural language processing, subject to Google AI / Google Cloud Terms and Privacy Policy.</li>
+      </ul>
+
+      <h3>5. Target Audience and Protection of Minors</h3>
+      <p><strong>Social AI</strong> is intended exclusively for users aged <strong>13 years or older</strong>. For users aged <strong>13 to 17</strong>, app usage and API key setup must occur with the knowledge and supervision of a parent or legal guardian (including Google Family Link accounts).</p>
+
+      <h3>6. User Rights and Contact</h3>
+      <p>Because all data resides strictly on your device, you can clear app data or uninstall the app at any time to permanently erase all local records. Contact: <strong>suporte.socialai@gmail.com</strong>.</p>
+
+      <h2 class="part-title">PART II — TERMS OF USE</h2>
+
+      <h3>1. Acceptance of Terms and Parental Supervision (13+)</h3>
+      <p>By downloading or using <strong>Social AI</strong>, you confirm that you are <strong>13 years of age or older</strong> and agree to these Terms. For teenagers aged <strong>13 to 17</strong> (including Google Family Link accounts), installation, API key configuration, and all generated or published content occur under the supervision and <strong>sole responsibility of their parents or legal guardians</strong>.</p>
+
+      <h3>2. Nature of the Tool and AI-Generated Content Disclaimer</h3>
+      <p>Social AI is an independent productivity tool with <strong>no affiliation, sponsorship, or endorsement</strong> from any social network or third-party platform. Suggested replies are generated by artificial intelligence (Google Gemini); users must review any suggestion before sending or publishing and are <strong>solely responsible for any content they publish or send to third parties</strong>.</p>
+
+      <h3>3. Responsible Use and Prohibited Conduct</h3>
+      <ul>
+        <li>Do not use Social AI for defamation, harassment, hate speech, threats, or any unlawful act;</li>
+        <li>Do not capture or disclose confidential information, passwords, banking details, or private conversations without consent;</li>
+        <li>Do not violate third-party platform terms or reverse-engineer the app.</li>
+      </ul>
+
+      <h3>4. Bring Your Own API Key (BYOK) and Warranties</h3>
+      <p>Functionality requires a valid Google AI Studio API key obtained by the user. The Developer is not responsible for Google quota limits or billing charges. The app is provided "as is" and "as available" without warranty of uninterrupted operation.</p>
+
+      <h3>5. Updates and Governing Law</h3>
+      <p>The Developer may update these Terms at any time. Any disputes shall be governed by the courts of the Developer's domicile in Brazil.</p>
+    </div>
+
+    <footer>&copy; 2026 Social AI &mdash; All rights reserved. Contact: suporte.socialai@gmail.com</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-pt').classList.toggle('hidden', lang === 'en');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('pt')) setLang('en');
+  </script>
 </body>
 </html>
